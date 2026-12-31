@@ -34,5 +34,7 @@ export const env = {
     password: process.env.DB_PASSWORD ?? '',
     database: process.env.DB_NAME,
     connectionLimit: parsePositiveInt(process.env.DB_CONNECTION_LIMIT, 10),
+    ssl: process.env.DB_SSL === 'true',
+    sslRejectUnauthorized: process.env.DB_SSL_REJECT_UNAUTHORIZED !== 'false',
   },
 };
