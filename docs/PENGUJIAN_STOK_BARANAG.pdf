@@ -1,0 +1,516 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 18 /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R 32 0 R 34 0 R 36 0 R 38 0 R 40 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 492 >>
+stream
+q 0.09 0.22 0.36 rg 0 800 595 42 re f Q
+BT /F2 9 Tf 1 1 1 rg 48 816 Td (STOK BARANAG  |  STOK BARANAG) Tj ET
+BT /F2 13 Tf 20A4D8 rg 48 735 Td (LAPORAN PENGUJIAN SISTEM) Tj ET
+BT /F2 29 Tf 17365D rg 48 684 Td (STOK BARANAG) Tj ET
+BT /F2 16 Tf 1769AA rg 48 643 Td (PENGUJIAN BLACK-BOX) Tj ET
+BT /F2 16 Tf 1769AA rg 48 623 Td (& EVALUASI KELAYAKAN) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 48 28 Td (Dokumen rencana - kasus belum dieksekusi) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 530 28 Td (1/18) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 694 >>
+stream
+q 0.09 0.22 0.36 rg 0 800 595 42 re f Q
+BT /F2 9 Tf 1 1 1 rg 48 816 Td (STOK BARANAG  |  STOK BARANAG) Tj ET
+BT /F2 17 Tf 17365D rg 48 735 Td (STOK BARANAG) Tj ET
+BT /F1 9 Tf 26364A rg 48 711 Td (Jenis dokumen: Pengujian black-box dan evaluasi kelayakan perangkat lunak) Tj ET
+BT /F1 9 Tf 26364A rg 48 698 Td (Acuan kualitas: ISO/IEC 25010:2011 \(tiga karakteristik terpilih\)) Tj ET
+BT /F1 9 Tf 26364A rg 48 685 Td (Versi aplikasi: Prototype front-end) Tj ET
+BT /F1 9 Tf 26364A rg 48 672 Td (Status pengujian: Rencana kasus uji; belum dieksekusi) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 48 28 Td (Dokumen rencana - kasus belum dieksekusi) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 530 28 Td (2/18) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 1151 >>
+stream
+q 0.09 0.22 0.36 rg 0 800 595 42 re f Q
+BT /F2 9 Tf 1 1 1 rg 48 816 Td (STOK BARANAG  |  1. Tujuan dan ruang lingkup) Tj ET
+BT /F2 17 Tf 17365D rg 48 735 Td (1. Tujuan dan ruang lingkup) Tj ET
+BT /F1 9 Tf 26364A rg 48 711 Td (Dokumen ini merinci pengujian black-box melalui antarmuka untuk Dashboard, Pengelolaan Data Barang,) Tj ET
+BT /F1 9 Tf 26364A rg 48 698 Td (Pengelolaan Kategori Barang, Pencatatan Barang Masuk, Pencatatan Barang Keluar, Pemantauan Stok) Tj ET
+BT /F1 9 Tf 26364A rg 48 685 Td (Barang, dan Pembuatan Laporan. Dokumen ini juga menyediakan kuesioner kelayakan berdasarkan tiga) Tj ET
+BT /F1 9 Tf 26364A rg 48 672 Td (karakteristik kualitas ISO/IEC 25010.) Tj ET
+BT /F1 9 Tf 26364A rg 48 659 Td (Pengujian black-box memeriksa masukan dan keluaran yang tampak bagi pengguna, tanpa menguji kode) Tj ET
+BT /F1 9 Tf 26364A rg 48 646 Td (internal. Kuesioner ISO merupakan instrumen evaluasi pengguna dan bukan sertifikasi atau klaim) Tj ET
+BT /F1 9 Tf 26364A rg 48 633 Td (kepatuhan ISO.) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 48 28 Td (Dokumen rencana - kasus belum dieksekusi) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 530 28 Td (3/18) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 1612 >>
+stream
+q 0.09 0.22 0.36 rg 0 800 595 42 re f Q
+BT /F2 9 Tf 1 1 1 rg 48 816 Td (STOK BARANAG  |  2. Prasyarat dan aturan pengujian) Tj ET
+BT /F2 17 Tf 17365D rg 48 735 Td (2. Prasyarat dan aturan pengujian) Tj ET
+BT /F1 9 Tf 26364A rg 48 711 Td (Jalankan aplikasi dengan npm run dev, kemudian buka alamat lokal Vite.) Tj ET
+BT /F1 9 Tf 26364A rg 48 698 Td (Login melalui layar demo. Login hanya simulasi UI; aplikasi tidak memvalidasi kredensial ke server.) Tj ET
+BT /F1 9 Tf 26364A rg 48 685 Td (Data seed terdiri dari 8 barang dan 5 transaksi. Muat ulang halaman untuk mengembalikan seed sebelum) Tj ET
+BT /F1 9 Tf 26364A rg 48 672 Td (setiap skenario yang menyebut data awal.) Tj ET
+BT /F1 9 Tf 26364A rg 48 659 Td (Perubahan data hanya tersimpan di state browser selama sesi dan akan hilang setelah halaman dimuat) Tj ET
+BT /F1 9 Tf 26364A rg 48 646 Td (ulang.) Tj ET
+BT /F1 9 Tf 26364A rg 48 633 Td (Untuk setiap kasus, isi hasil aktual dan status berdasarkan hasil pelaksanaan. Semua kasus di bawah) Tj ET
+BT /F1 9 Tf 26364A rg 48 620 Td (berstatus Belum dijalankan.) Tj ET
+BT /F1 9 Tf 26364A rg 48 607 Td (Data acuan seed: total stok 179 unit; Kertas A4 80 gsm memiliki 42 Rim; Tinta Printer Hitam 8 Botol;) Tj ET
+BT /F1 9 Tf 26364A rg 48 594 Td (Map Folder Plastik 5 Pak; Cairan Pembersih 0 Botol. Status stok mengikuti aturan: Aman jika stok >) Tj ET
+BT /F1 9 Tf 26364A rg 48 581 Td (batas minimum, Menipis jika stok > 0 dan <= batas minimum, Habis jika stok = 0.) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 48 28 Td (Dokumen rencana - kasus belum dieksekusi) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 530 28 Td (4/18) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 335 >>
+stream
+q 0.09 0.22 0.36 rg 0 800 595 42 re f Q
+BT /F2 9 Tf 1 1 1 rg 48 816 Td (STOK BARANAG  |  3. Kasus pengujian black-box) Tj ET
+BT /F2 17 Tf 17365D rg 48 735 Td (3. Kasus pengujian black-box) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 48 28 Td (Dokumen rencana - kasus belum dieksekusi) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 530 28 Td (5/18) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 1906 >>
+stream
+q 0.09 0.22 0.36 rg 0 800 595 42 re f Q
+BT /F2 9 Tf 1 1 1 rg 48 816 Td (STOK BARANAG  |  3.1 Dashboard) Tj ET
+BT /F2 12 Tf 17365D rg 48 735 Td (3.1 Dashboard) Tj ET
+BT /F2 10 Tf 1769AA rg 48 716 Td (DASH-01) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 702 Td (Langkah: Login dan buka Dashboard pada data seed.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 689.5 Td (Harapan: KPI menunjukkan 8 jenis barang, 179 total unit, dan 3 barang pada atau di bawah stok minimum.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 677 Td (Nilai persediaan tampil dalam format Rupiah.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 664.5 Td (Status: Belum dijalankan) Tj ET
+BT /F2 10 Tf 1769AA rg 48 645.5 Td (DASH-02) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 631.5 Td (Langkah: Periksa bagian Perlu Perhatian.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 619 Td (Harapan: Daftar menampilkan barang yang stoknya <= minimum; jumlah indikator menunjukkan 3 item dan) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 606.5 Td (tombol monitoring membuka Pemantauan Stok Barang.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 594 Td (Status: Belum dijalankan) Tj ET
+BT /F2 10 Tf 1769AA rg 48 575 Td (DASH-03) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 561 Td (Langkah: Periksa tabel Transaksi Terbaru, lalu tekan Lihat laporan.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 548.5 Td (Harapan: Maksimal 4 transaksi terbaru ditampilkan; tombol membuka modul Laporan.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 536 Td (Status: Belum dijalankan) Tj ET
+BT /F2 10 Tf 1769AA rg 48 517 Td (DASH-04) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 503 Td (Langkah: Catat barang masuk 5 Rim Kertas A4, lalu kembali ke Dashboard.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 490.5 Td (Harapan: Total unit bertambah dari 179 menjadi 184 dan nilai ringkasan mengikuti state stok terbaru.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 478 Td (Status: Belum dijalankan) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 48 28 Td (Dokumen rencana - kasus belum dieksekusi) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 530 28 Td (6/18) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 2081 >>
+stream
+q 0.09 0.22 0.36 rg 0 800 595 42 re f Q
+BT /F2 9 Tf 1 1 1 rg 48 816 Td (STOK BARANAG  |  3.2 Pengelolaan Data Barang) Tj ET
+BT /F2 12 Tf 17365D rg 48 735 Td (3.2 Pengelolaan Data Barang) Tj ET
+BT /F2 10 Tf 1769AA rg 48 716 Td (BRG-01) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 702 Td (Langkah: Buka Data Barang dengan data seed.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 689.5 Td (Harapan: Tabel menampilkan 8 barang beserta kategori, lokasi, stok, harga, dan status.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 677 Td (Status: Belum dijalankan) Tj ET
+BT /F2 10 Tf 1769AA rg 48 658 Td (BRG-02) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 644 Td (Langkah: Cari Kertas A4 80 gsm, lalu cari BRG-002; coba pula kata yang tidak cocok.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 631.5 Td (Harapan: Pencarian nama dan kode menemukan barang terkait; kata yang tidak cocok menampilkan pesan Barang) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 619 Td (tidak ditemukan.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 606.5 Td (Status: Belum dijalankan) Tj ET
+BT /F2 10 Tf 1769AA rg 48 587.5 Td (BRG-03) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 573.5 Td (Langkah: Filter kategori Elektronik, lalu pilih Semua kategori.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 561 Td (Harapan: Filter Elektronik hanya menampilkan barang kategori tersebut; Semua kategori mengembalikan) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 548.5 Td (seluruh barang.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 536 Td (Status: Belum dijalankan) Tj ET
+BT /F2 10 Tf 1769AA rg 48 517 Td (BRG-04) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 503 Td (Langkah: Tambah barang Uji Black Box, kategori ATK, Pcs, stok 12, minimum 5, harga 10000, lokasi Rak Uji.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 490.5 Td (Ulangi simpan dengan nama kosong.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 478 Td (Harapan: Data valid tersimpan dan berstatus Aman; nama kosong ditolak validasi browser dan tidak membuat) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 465.5 Td (barang baru.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 453 Td (Status: Belum dijalankan) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 48 28 Td (Dokumen rencana - kasus belum dieksekusi) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 530 28 Td (7/18) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 1846 >>
+stream
+q 0.09 0.22 0.36 rg 0 800 595 42 re f Q
+BT /F2 9 Tf 1 1 1 rg 48 816 Td (STOK BARANAG  |  3.3 Pengelolaan Kategori Barang) Tj ET
+BT /F2 12 Tf 17365D rg 48 735 Td (3.3 Pengelolaan Kategori Barang) Tj ET
+BT /F2 10 Tf 1769AA rg 48 716 Td (KAT-01) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 702 Td (Langkah: Buka modul Kategori Barang.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 689.5 Td (Harapan: Tiga kategori seed tampil: ATK \(3 jenis\), Elektronik \(3 jenis\), dan Perlengkapan \(2 jenis\).) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 677 Td (Status: Belum dijalankan) Tj ET
+BT /F2 10 Tf 1769AA rg 48 658 Td (KAT-02) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 644 Td (Langkah: Tekan Tambah Kategori.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 631.5 Td (Harapan: Aplikasi menampilkan pemberitahuan bahwa form kategori akan tersedia pada tahap berikutnya;) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 619 Td (kategori baru tidak dibuat.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 606.5 Td (Status: Belum dijalankan) Tj ET
+BT /F2 10 Tf 1769AA rg 48 587.5 Td (KAT-03) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 573.5 Td (Langkah: Tekan tombol Pengaturan kategori pada salah satu kartu.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 561 Td (Harapan: Aplikasi menampilkan pemberitahuan pengaturan kategori demo; tidak ada perubahan data kategori.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 548.5 Td (Status: Belum dijalankan) Tj ET
+BT /F2 10 Tf 1769AA rg 48 529.5 Td (KAT-04) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 515.5 Td (Langkah: Setelah mencoba aksi placeholder, kembali ke Data Barang dan filter kategori ATK.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 503 Td (Harapan: Data kategori seed tetap tersedia dan filter ATK menampilkan barang kategori ATK.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 490.5 Td (Status: Belum dijalankan) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 48 28 Td (Dokumen rencana - kasus belum dieksekusi) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 530 28 Td (8/18) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 19 0 R >>
+endobj
+21 0 obj
+<< /Length 1770 >>
+stream
+q 0.09 0.22 0.36 rg 0 800 595 42 re f Q
+BT /F2 9 Tf 1 1 1 rg 48 816 Td (STOK BARANAG  |  3.4 Pencatatan Barang Masuk) Tj ET
+BT /F2 12 Tf 17365D rg 48 735 Td (3.4 Pencatatan Barang Masuk) Tj ET
+BT /F2 10 Tf 1769AA rg 48 716 Td (MAS-01) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 702 Td (Langkah: Dari data seed, catat barang masuk 5 Rim Kertas A4 80 gsm.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 689.5 Td (Harapan: Stok berubah dari 42 menjadi 47 Rim dan satu transaksi Masuk baru tercatat.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 677 Td (Status: Belum dijalankan) Tj ET
+BT /F2 10 Tf 1769AA rg 48 658 Td (MAS-02) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 644 Td (Langkah: Simpan transaksi masuk dengan jumlah 1 untuk barang yang tersedia.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 631.5 Td (Harapan: Stok barang terpilih bertambah tepat 1 dan jumlah/riwayat transaksi masuk bertambah satu.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 619 Td (Status: Belum dijalankan) Tj ET
+BT /F2 10 Tf 1769AA rg 48 600 Td (MAS-03) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 586 Td (Langkah: Isi jumlah 0 atau angka negatif pada form barang masuk, lalu coba simpan.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 573.5 Td (Harapan: Validasi jumlah minimum 1 mencegah transaksi disimpan; stok dan riwayat tidak berubah.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 561 Td (Status: Belum dijalankan) Tj ET
+BT /F2 10 Tf 1769AA rg 48 542 Td (MAS-04) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 528 Td (Langkah: Buka form, isi barang dan jumlah, lalu tekan Batal.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 515.5 Td (Harapan: Form tertutup; tidak ada transaksi baru dan stok tidak berubah.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 503 Td (Status: Belum dijalankan) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 48 28 Td (Dokumen rencana - kasus belum dieksekusi) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 530 28 Td (9/18) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 21 0 R >>
+endobj
+23 0 obj
+<< /Length 1936 >>
+stream
+q 0.09 0.22 0.36 rg 0 800 595 42 re f Q
+BT /F2 9 Tf 1 1 1 rg 48 816 Td (STOK BARANAG  |  3.5 Pencatatan Barang Keluar) Tj ET
+BT /F2 12 Tf 17365D rg 48 735 Td (3.5 Pencatatan Barang Keluar) Tj ET
+BT /F2 10 Tf 1769AA rg 48 716 Td (KEL-01) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 702 Td (Langkah: Dari data seed, catat barang keluar 3 Botol Tinta Printer Hitam.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 689.5 Td (Harapan: Stok berubah dari 8 menjadi 5 Botol dan transaksi Keluar baru tercatat.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 677 Td (Status: Belum dijalankan) Tj ET
+BT /F2 10 Tf 1769AA rg 48 658 Td (KEL-02) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 644 Td (Langkah: Coba mengeluarkan 9 Botol Tinta Printer Hitam saat stok 8.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 631.5 Td (Harapan: Aplikasi mencegah jumlah melebihi stok atau menampilkan pesan stok tidak mencukupi; stok tetap 8) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 619 Td (dan riwayat tidak bertambah.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 606.5 Td (Status: Belum dijalankan) Tj ET
+BT /F2 10 Tf 1769AA rg 48 587.5 Td (KEL-03) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 573.5 Td (Langkah: Catat seluruh stok Cairan Pembersih yang bernilai 0 atau coba jumlah 0.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 561 Td (Harapan: Kuantitas kurang dari 1 tidak dapat disimpan; stok tidak menjadi negatif dan transaksi tidak) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 548.5 Td (tercatat.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 536 Td (Status: Belum dijalankan) Tj ET
+BT /F2 10 Tf 1769AA rg 48 517 Td (KEL-04) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 503 Td (Langkah: Dari data seed, keluarkan 5 Pak Map Folder Plastik.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 490.5 Td (Harapan: Transaksi berhasil, stok menjadi 0, dan status barang berubah menjadi Habis pada pemantauan.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 478 Td (Status: Belum dijalankan) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 48 28 Td (Dokumen rencana - kasus belum dieksekusi) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 530 28 Td (10/18) Tj ET
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 23 0 R >>
+endobj
+25 0 obj
+<< /Length 1872 >>
+stream
+q 0.09 0.22 0.36 rg 0 800 595 42 re f Q
+BT /F2 9 Tf 1 1 1 rg 48 816 Td (STOK BARANAG  |  3.6 Pemantauan Stok Barang) Tj ET
+BT /F2 12 Tf 17365D rg 48 735 Td (3.6 Pemantauan Stok Barang) Tj ET
+BT /F2 10 Tf 1769AA rg 48 716 Td (MON-01) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 702 Td (Langkah: Periksa barang dengan stok di atas minimum, stok positif <= minimum, dan stok nol.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 689.5 Td (Harapan: Status masing-masing sesuai aturan: Aman, Menipis, dan Habis.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 677 Td (Status: Belum dijalankan) Tj ET
+BT /F2 10 Tf 1769AA rg 48 658 Td (MON-02) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 644 Td (Langkah: Pilih filter Aman, Menipis, Habis, kemudian Semua status.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 631.5 Td (Harapan: Setiap filter hanya menampilkan status yang dipilih; Semua status menampilkan seluruh barang.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 619 Td (Status: Belum dijalankan) Tj ET
+BT /F2 10 Tf 1769AA rg 48 600 Td (MON-03) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 586 Td (Langkah: Periksa rekomendasi pada barang Aman, Menipis, dan Habis.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 573.5 Td (Harapan: Aman menampilkan Tidak perlu tindakan; Menipis menyarankan restock; Habis menyarankan pengadaan) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 561 Td (segera.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 548.5 Td (Status: Belum dijalankan) Tj ET
+BT /F2 10 Tf 1769AA rg 48 529.5 Td (MON-04) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 515.5 Td (Langkah: Catat transaksi yang mengubah stok, lalu kembali ke Pemantauan Stok Barang.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 503 Td (Harapan: Stok, indikator status, ringkasan jumlah status, dan rekomendasi mengikuti stok terbaru.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 490.5 Td (Status: Belum dijalankan) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 48 28 Td (Dokumen rencana - kasus belum dieksekusi) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 530 28 Td (11/18) Tj ET
+endstream
+endobj
+26 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 25 0 R >>
+endobj
+27 0 obj
+<< /Length 2162 >>
+stream
+q 0.09 0.22 0.36 rg 0 800 595 42 re f Q
+BT /F2 9 Tf 1 1 1 rg 48 816 Td (STOK BARANAG  |  3.7 Pembuatan Laporan) Tj ET
+BT /F2 12 Tf 17365D rg 48 735 Td (3.7 Pembuatan Laporan) Tj ET
+BT /F2 10 Tf 1769AA rg 48 716 Td (LAP-01) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 702 Td (Langkah: Di Laporan, pilih jenis Masuk, lalu Keluar, kemudian Semua transaksi.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 689.5 Td (Harapan: Tabel dan jumlah transaksi ditemukan menyesuaikan pilihan jenis; Semua transaksi menampilkan) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 677 Td (seluruh riwayat.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 664.5 Td (Status: Belum dijalankan) Tj ET
+BT /F2 10 Tf 1769AA rg 48 645.5 Td (LAP-02) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 631.5 Td (Langkah: Pilih periode 15 Okt 2026, 14 Okt 2026, kemudian Semua data.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 619 Td (Harapan: Periode menampilkan transaksi pada atau setelah tanggal batas; Semua data menampilkan semua) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 606.5 Td (transaksi seed.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 594 Td (Status: Belum dijalankan) Tj ET
+BT /F2 10 Tf 1769AA rg 48 575 Td (LAP-03) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 561 Td (Langkah: Terapkan filter periode dan jenis transaksi, tekan Ekspor CSV, lalu buka file unduhan.) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 548.5 Td (Harapan: File laporan-transaksi-stockpilot.csv berhasil diunduh dan isinya sesuai filter, dengan kolom) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 536 Td (ID, jenis, kode/nama barang, jumlah, tanggal, petugas, dan catatan.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 523.5 Td (Status: Belum dijalankan) Tj ET
+BT /F2 10 Tf 1769AA rg 48 504.5 Td (LAP-04) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 490.5 Td (Langkah: Ekspor laporan tanpa filter \(Semua data dan Semua transaksi\).) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 478 Td (Harapan: CSV berisi seluruh transaksi seed dan header kolom yang sesuai; file dapat dibuka sebagai teks) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 465.5 Td (atau melalui aplikasi spreadsheet.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 453 Td (Status: Belum dijalankan) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 48 28 Td (Dokumen rencana - kasus belum dieksekusi) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 530 28 Td (12/18) Tj ET
+endstream
+endobj
+28 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 27 0 R >>
+endobj
+29 0 obj
+<< /Length 350 >>
+stream
+q 0.09 0.22 0.36 rg 0 800 595 42 re f Q
+BT /F2 9 Tf 1 1 1 rg 48 816 Td (STOK BARANAG  |  4. Evaluasi kelayakan ISO/IEC 25010) Tj ET
+BT /F2 17 Tf 17365D rg 48 735 Td (4. Evaluasi kelayakan ISO/IEC 25010) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 48 28 Td (Dokumen rencana - kasus belum dieksekusi) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 530 28 Td (13/18) Tj ET
+endstream
+endobj
+30 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 29 0 R >>
+endobj
+31 0 obj
+<< /Length 1463 >>
+stream
+q 0.09 0.22 0.36 rg 0 800 595 42 re f Q
+BT /F2 9 Tf 1 1 1 rg 48 816 Td (STOK BARANAG  |  4.1 Karakteristik yang dipilih) Tj ET
+BT /F2 12 Tf 17365D rg 48 735 Td (4.1 Karakteristik yang dipilih) Tj ET
+BT /F1 9 Tf 26364A rg 48 716 Td (Instrumen ini mengadaptasi tiga karakteristik dari model kualitas produk ISO/IEC 25010:2011:) Tj ET
+BT /F1 9 Tf 26364A rg 48 703 Td (Kesesuaian fungsional \(Functional suitability\): sejauh mana fungsi yang tersedia memenuhi kebutuhan) Tj ET
+BT /F1 9 Tf 26364A rg 48 690 Td (dan menghasilkan keluaran yang benar.) Tj ET
+BT /F1 9 Tf 26364A rg 48 677 Td (Usability \(kemudahan penggunaan\): sejauh mana pengguna dapat memahami, mempelajari, dan) Tj ET
+BT /F1 9 Tf 26364A rg 48 664 Td (mengoperasikan aplikasi dengan mudah.) Tj ET
+BT /F1 9 Tf 26364A rg 48 651 Td (Reliabilitas \(Reliability\): sejauh mana aplikasi mempertahankan perilaku yang konsisten dan benar) Tj ET
+BT /F1 9 Tf 26364A rg 48 638 Td (dalam kondisi penggunaan yang ditentukan.) Tj ET
+BT /F1 9 Tf 26364A rg 48 625 Td (Pemilihan tiga karakteristik ini dibatasi untuk evaluasi prototype stok. Kuesioner berikut adalah) Tj ET
+BT /F1 9 Tf 26364A rg 48 612 Td (instrumen persepsi pengguna; hasilnya tidak dengan sendirinya membuktikan sertifikasi atau) Tj ET
+BT /F1 9 Tf 26364A rg 48 599 Td (kesesuaian penuh terhadap ISO.) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 48 28 Td (Dokumen rencana - kasus belum dieksekusi) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 530 28 Td (14/18) Tj ET
+endstream
+endobj
+32 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 31 0 R >>
+endobj
+33 0 obj
+<< /Length 755 >>
+stream
+q 0.09 0.22 0.36 rg 0 800 595 42 re f Q
+BT /F2 9 Tf 1 1 1 rg 48 816 Td (STOK BARANAG  |  4.2 Petunjuk pengisian) Tj ET
+BT /F2 12 Tf 17365D rg 48 735 Td (4.2 Petunjuk pengisian) Tj ET
+BT /F1 9 Tf 26364A rg 48 716 Td (Responden mencoba aplikasi terlebih dahulu, kemudian memberi satu nilai pada setiap pernyataan:) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 703 Td (1 | Sangat Tidak Setuju) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 690.5 Td (2 | Tidak Setuju) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 678 Td (3 | Netral) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 665.5 Td (4 | Setuju) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 653 Td (5 | Sangat Setuju) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 48 28 Td (Dokumen rencana - kasus belum dieksekusi) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 530 28 Td (15/18) Tj ET
+endstream
+endobj
+34 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 33 0 R >>
+endobj
+35 0 obj
+<< /Length 3287 >>
+stream
+q 0.09 0.22 0.36 rg 0 800 595 42 re f Q
+BT /F2 9 Tf 1 1 1 rg 48 816 Td (STOK BARANAG  |  4.3 Pernyataan kuesioner) Tj ET
+BT /F2 12 Tf 17365D rg 48 735 Td (4.3 Pernyataan kuesioner) Tj ET
+BT /F2 12 Tf 17365D rg 48 716 Td (A. Kesesuaian fungsional) Tj ET
+BT /F1 9 Tf 26364A rg 48 697 Td (F1  Dashboard menampilkan ringkasan stok yang sesuai dengan data barang yang tersedia.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 684 Td (Nilai \(1-5\):  ____) Tj ET
+BT /F1 9 Tf 26364A rg 48 669 Td (F2  Pencarian, filter, dan penambahan data barang bekerja sesuai masukan pengguna.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 656 Td (Nilai \(1-5\):  ____) Tj ET
+BT /F1 9 Tf 26364A rg 48 641 Td (F3  Pencatatan barang masuk menambah stok barang yang dipilih dengan jumlah yang benar.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 628 Td (Nilai \(1-5\):  ____) Tj ET
+BT /F1 9 Tf 26364A rg 48 613 Td (F4  Pencatatan barang keluar mengurangi stok dan mencegah jumlah stok menjadi negatif.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 600 Td (Nilai \(1-5\):  ____) Tj ET
+BT /F1 9 Tf 26364A rg 48 585 Td (F5  Filter monitoring dan laporan menampilkan data yang sesuai dengan kriteria yang dipilih.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 572 Td (Nilai \(1-5\):  ____) Tj ET
+BT /F2 12 Tf 17365D rg 48 557 Td (B. Usability \(kemudahan penggunaan\)) Tj ET
+BT /F1 9 Tf 26364A rg 48 538 Td (U1  Nama menu dan navigasi memudahkan saya menemukan modul yang dibutuhkan.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 525 Td (Nilai \(1-5\):  ____) Tj ET
+BT /F1 9 Tf 26364A rg 48 510 Td (U2  Informasi stok, status, dan ringkasan pada Dashboard mudah dipahami.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 497 Td (Nilai \(1-5\):  ____) Tj ET
+BT /F1 9 Tf 26364A rg 48 482 Td (U3  Form barang dan transaksi mudah diisi tanpa kebingungan.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 469 Td (Nilai \(1-5\):  ____) Tj ET
+BT /F1 9 Tf 26364A rg 48 454 Td (U4  Pesan validasi dan pemberitahuan membantu saya memahami tindakan yang perlu dilakukan.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 441 Td (Nilai \(1-5\):  ____) Tj ET
+BT /F1 9 Tf 26364A rg 48 426 Td (U5  Tampilan aplikasi tetap nyaman digunakan pada ukuran layar perangkat saya.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 413 Td (Nilai \(1-5\):  ____) Tj ET
+BT /F2 12 Tf 17365D rg 48 398 Td (C. Reliabilitas) Tj ET
+BT /F1 9 Tf 26364A rg 48 379 Td (R1  Aplikasi dapat dibuka dan digunakan tanpa kegagalan selama sesi pengujian.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 366 Td (Nilai \(1-5\):  ____) Tj ET
+BT /F1 9 Tf 26364A rg 48 351 Td (R2  Nilai stok tetap konsisten setelah transaksi berhasil dicatat.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 338 Td (Nilai \(1-5\):  ____) Tj ET
+BT /F1 9 Tf 26364A rg 48 323 Td (R3  Aplikasi menolak transaksi keluar yang melebihi stok yang tersedia.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 310 Td (Nilai \(1-5\):  ____) Tj ET
+BT /F1 9 Tf 26364A rg 48 295 Td (R4  Perubahan filter atau perpindahan antar modul tidak menyebabkan data sesi berubah secara tidak semestinya.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 282 Td (Nilai \(1-5\):  ____) Tj ET
+BT /F1 9 Tf 26364A rg 48 267 Td (R5  Ekspor laporan menghasilkan file yang dapat dibuka dan berisi data transaksi yang dipilih.) Tj ET
+BT /F1 8 Tf 7A8797 rg 48 254 Td (Nilai \(1-5\):  ____) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 48 28 Td (Dokumen rencana - kasus belum dieksekusi) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 530 28 Td (16/18) Tj ET
+endstream
+endobj
+36 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 35 0 R >>
+endobj
+37 0 obj
+<< /Length 1684 >>
+stream
+q 0.09 0.22 0.36 rg 0 800 595 42 re f Q
+BT /F2 9 Tf 1 1 1 rg 48 816 Td (STOK BARANAG  |  4.4 Penghitungan dan interpretasi) Tj ET
+BT /F2 12 Tf 17365D rg 48 735 Td (4.4 Penghitungan dan interpretasi) Tj ET
+BT /F1 9 Tf 26364A rg 48 716 Td (Hitung skor setiap karakteristik secara terpisah:) Tj ET
+BT /F1 9 Tf 26364A rg 48 703 Td (Persentase karakteristik = \(total nilai jawaban / \(jumlah responden x 5 pernyataan x 5\)\) x 100%) Tj ET
+BT /F1 9 Tf 26364A rg 48 690 Td (Skor keseluruhan dapat dihitung dengan rumus yang sama menggunakan 15 pernyataan sebagai pengganti) Tj ET
+BT /F1 9 Tf 26364A rg 48 677 Td (5. Pernyataan kosong tidak dimasukkan; jika ada respons kosong, minta responden melengkapinya) Tj ET
+BT /F1 9 Tf 26364A rg 48 664 Td (sebelum penghitungan.) Tj ET
+BT /F1 9 Tf 26364A rg 48 651 Td (Rentang interpretasi berikut adalah konvensi penilaian yang dipakai dalam laporan ini, bukan ambang) Tj ET
+BT /F1 9 Tf 26364A rg 48 638 Td (batas yang ditetapkan ISO:) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 625 Td (81-100% | Sangat layak) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 612.5 Td (61-80% | Layak) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 600 Td (41-60% | Cukup layak) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 587.5 Td (21-40% | Kurang layak) Tj ET
+BT /F1 8.5 Tf 26364A rg 48 575 Td (0-20% | Tidak layak) Tj ET
+BT /F1 9 Tf 26364A rg 48 562.5 Td (Laporkan jumlah responden, skor tiap karakteristik, skor keseluruhan, dan komentar responden. Jangan) Tj ET
+BT /F1 9 Tf 26364A rg 48 549.5 Td (menyimpulkan hasil kelayakan sebelum kuesioner benar-benar diisi.) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 48 28 Td (Dokumen rencana - kasus belum dieksekusi) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 530 28 Td (17/18) Tj ET
+endstream
+endobj
+38 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 37 0 R >>
+endobj
+39 0 obj
+<< /Length 1105 >>
+stream
+q 0.09 0.22 0.36 rg 0 800 595 42 re f Q
+BT /F2 9 Tf 1 1 1 rg 48 816 Td (STOK BARANAG  |  5. Batasan dan catatan) Tj ET
+BT /F2 17 Tf 17365D rg 48 735 Td (5. Batasan dan catatan) Tj ET
+BT /F1 9 Tf 26364A rg 48 711 Td (Kasus uji dan kuesioner ini disusun dari perilaku prototype front-end dan belum dieksekusi.) Tj ET
+BT /F1 9 Tf 26364A rg 48 698 Td (Login tidak memvalidasi identitas ke server dan tidak menguji autentikasi produksi.) Tj ET
+BT /F1 9 Tf 26364A rg 48 685 Td (Data barang/transaksi bersifat sementara dan akan kembali ke seed setelah reload.) Tj ET
+BT /F1 9 Tf 26364A rg 48 672 Td (CRUD kategori belum tersedia; kasus kategori menguji tampilan serta pemberitahuan placeholder, bukan) Tj ET
+BT /F1 9 Tf 26364A rg 48 659 Td (pengelolaan kategori penuh.) Tj ET
+BT /F1 9 Tf 26364A rg 48 646 Td (Hasil kuesioner mengukur persepsi responden terhadap tiga karakteristik terpilih dan bukan) Tj ET
+BT /F1 9 Tf 26364A rg 48 633 Td (audit/sertifikasi ISO.) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 48 28 Td (Dokumen rencana - kasus belum dieksekusi) Tj ET
+BT /F1 8 Tf 0.45 0.51 0.58 rg 530 28 Td (18/18) Tj ET
+endstream
+endobj
+40 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 39 0 R >>
+endobj
+xref
+0 41
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000234 00000 n 
+0000000331 00000 n 
+0000000433 00000 n 
+0000000976 00000 n 
+0000001112 00000 n 
+0000001857 00000 n 
+0000001993 00000 n 
+0000003196 00000 n 
+0000003333 00000 n 
+0000004998 00000 n 
+0000005136 00000 n 
+0000005523 00000 n 
+0000005661 00000 n 
+0000007620 00000 n 
+0000007758 00000 n 
+0000009892 00000 n 
+0000010030 00000 n 
+0000011929 00000 n 
+0000012067 00000 n 
+0000013890 00000 n 
+0000014028 00000 n 
+0000016017 00000 n 
+0000016155 00000 n 
+0000018080 00000 n 
+0000018218 00000 n 
+0000020433 00000 n 
+0000020571 00000 n 
+0000020973 00000 n 
+0000021111 00000 n 
+0000022627 00000 n 
+0000022765 00000 n 
+0000023572 00000 n 
+0000023710 00000 n 
+0000027050 00000 n 
+0000027188 00000 n 
+0000028925 00000 n 
+0000029063 00000 n 
+0000030221 00000 n 
+trailer
+<< /Size 41 /Root 1 0 R >>
+startxref
+30359
+%%EOF
