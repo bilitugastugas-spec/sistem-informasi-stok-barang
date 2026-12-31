@@ -17,6 +17,9 @@ async function initDatabase() {
     user: env.db.user,
     password: env.db.password,
     multipleStatements: true,
+    ...(env.db.ssl
+      ? { ssl: { rejectUnauthorized: env.db.sslRejectUnauthorized } }
+      : {}),
   });
 
   try {
