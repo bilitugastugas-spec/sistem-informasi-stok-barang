@@ -12,7 +12,12 @@ export const pool = mysql.createPool({
   queueLimit: 0,
   decimalNumbers: true,
   ...(env.db.ssl
-    ? { ssl: { rejectUnauthorized: env.db.sslRejectUnauthorized } }
+    ? {
+        ssl: {
+          minVersion: 'TLSv1.2',
+          rejectUnauthorized: env.db.sslRejectUnauthorized,
+        },
+      }
     : {}),
 });
 

@@ -19,6 +19,7 @@ export async function getHealth(_req, res) {
       },
     });
   } catch (err) {
+    console.error('[HealthCheck] Database connection failed:', err.code, err.message);
     return sendError(res, {
       statusCode: 503,
       message: 'Layanan berjalan namun database tidak terhubung',

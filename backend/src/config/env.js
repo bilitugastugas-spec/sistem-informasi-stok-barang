@@ -28,13 +28,16 @@ export const env = {
     expiresIn: process.env.JWT_EXPIRES_IN || '8h',
   },
   db: {
-    host: process.env.DB_HOST,
+    host: process.env.DB_HOST.trim(),
     port: parsePositiveInt(process.env.DB_PORT, 3306),
-    user: process.env.DB_USER,
+    user: process.env.DB_USER.trim(),
     password: process.env.DB_PASSWORD ?? '',
-    database: process.env.DB_NAME,
+    database: process.env.DB_NAME.trim(),
     connectionLimit: parsePositiveInt(process.env.DB_CONNECTION_LIMIT, 10),
-    ssl: process.env.DB_SSL === 'true',
-    sslRejectUnauthorized: process.env.DB_SSL_REJECT_UNAUTHORIZED !== 'false',
+    ssl: String(process.env.DB_SSL || '').trim().toLowerCase() === 'true',
+    sslRejectUnauthorized:
+      String(process.env.DB_SSL_REJECT_UNAUTHORIZED || 'true')
+        .trim()
+        .toLowerCase() !== 'false',
   },
 };
